@@ -1,0 +1,25 @@
+[server]
+address = "127.0.0.1"
+port = 8502
+headless = true
+maxUploadSize = 1
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#48D5C7"
+backgroundColor = "#0B1527"
+secondaryBackgroundColor = "#17263C"
+textColor = "#E6EDF7"
+font = "sans serif"
+borderColor = "#30435E"
+showWidgetBorder = true
+baseRadius = "medium"
+chartCategoricalColors = ["#4BC9BF", "#6AA7FF", "#A2B7D4", "#91C5FF"]

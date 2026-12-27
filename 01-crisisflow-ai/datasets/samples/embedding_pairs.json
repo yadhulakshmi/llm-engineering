@@ -1,0 +1,9 @@
+[
+  {"synthetic":true,"label":"English paraphrase","left":"Flooding at Pine Bend affected 12 people.","right":"Twelve residents were affected by a flood in Pine Bend."},
+  {"synthetic":true,"label":"Malayalam paraphrase","left":"പുഴക്കരയിൽ വെള്ളപ്പൊക്കം. 8 പേരെ ബാധിച്ചു.","right":"പുഴക്കരയിലെ വെള്ളപ്പൊക്കത്തിൽ എട്ട് പേർ ദുരിതത്തിലായി."},
+  {"synthetic":true,"label":"English–Malayalam equivalent","left":"Flooding in Puzhakkara affected 8 people.","right":"പുഴക്കരയിൽ വെള്ളപ്പൊക്കം. 8 പേരെ ബാധിച്ചു."},
+  {"synthetic":true,"label":"Different locations","left":"Flood at Pine Bend affected 12 people.","right":"Flood at Cedar Hill affected 12 people."},
+  {"synthetic":true,"label":"Different counts","left":"Flood at Pine Bend affected 12 people.","right":"Flood at Pine Bend affected 120 people."},
+  {"synthetic":true,"label":"Negated damage","left":"The bridge at Cedar Hill was damaged.","right":"The bridge at Cedar Hill was not damaged."},
+  {"synthetic":true,"label":"Unrelated","left":"Flood at Pine Bend affected 12 people.","right":"Wildfire smoke was seen near Amber Ridge."}
+]
